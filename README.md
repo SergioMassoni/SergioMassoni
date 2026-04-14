@@ -35,14 +35,6 @@
 
 ---
 
-## 📊 Estatísticas do GitHub
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SergioMassoni&show_icons=true&theme=tokyonight" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioMassoni&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Contato
 <p align="center">
   <a href="https://www.linkedin.com/in/sérgio-massoni/">
